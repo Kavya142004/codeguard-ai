@@ -1,0 +1,146 @@
+@import 'tailwindcss';
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+@import '@fontsource/ibm-plex-sans/700.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/600.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Theme colors. Components use the names below, never raw color values. */
+/* The look comes from code editors: petrol, square corners and the IBM Plex fonts. */
+:root {
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-code: 'IBM Plex Mono', ui-monospace, monospace;
+  --page: #f3f6f7;
+  --surface: #ffffff;
+  --hover: #e9eff1;
+  --line: #d9e2e5;
+  --line-strong: #b5c4c9;
+  --ink: #12252b;
+  --muted: #546a71;
+  --accent: #0f6674;
+  --accent-strong: #0b525e;
+  --accent-soft: #d5eaee;
+  --accent-ink: #0b5562;
+  --on-accent: #ffffff;
+  --focus: #0f6674;
+  --sidebar: #12252b;
+  --sidebar-active: #1f3d46;
+  --on-sidebar: #ffffff;
+  --control-radius: 3px;
+  --card-radius: 4px;
+}
+:root.dark {
+  --page: #0c1518;
+  --surface: #142125;
+  --hover: #1d2f35;
+  --line: #24383f;
+  --line-strong: #3d565e;
+  --ink: #e5eef0;
+  --muted: #9ab0b7;
+  --accent: #3fa9bb;
+  --accent-strong: #57bccd;
+  --accent-soft: #16404a;
+  --accent-ink: #8bd6e3;
+  --on-accent: #04171b;
+  --focus: #8bd6e3;
+  --sidebar: #091013;
+  --sidebar-active: #1a2e34;
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-code);
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-hover: var(--hover);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-active: var(--sidebar-active);
+  --color-on-sidebar: var(--on-sidebar);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-ink: var(--danger-ink);
+  --color-serious-soft: var(--serious-soft);
+  --color-serious-ink: var(--serious-ink);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-ink: var(--warning-ink);
+  --color-success-soft: var(--success-soft);
+  --color-success-ink: var(--success-ink);
+  --radius-control: var(--control-radius);
+  --radius-card: var(--card-radius);
+}
+
+/* Status colors are the same in every theme: they always mean good, warning or bad. */
+:root {
+  color-scheme: light;
+  --danger: #c22f31;
+  --danger-soft: #fce8e7;
+  --danger-ink: #a32022;
+  --serious: #e8762c;
+  --warning: #e0ab1b;
+  --serious-soft: #fdeadd;
+  --serious-ink: #96420d;
+  --warning-soft: #fcf1d2;
+  --warning-ink: #755000;
+  --success-soft: #e0f3e4;
+  --success-ink: #14682a;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --status-critical: #c22f31;
+  --status-high: #e8702a;
+  --status-medium: #e0a100;
+  --status-low: #8a97a6;
+  --status-good: #2f9e4d;
+}
+:root.dark {
+  color-scheme: dark;
+  --danger: #cf4a4b;
+  --danger-soft: #43201f;
+  --serious: #e98445;
+  --warning: #dfb443;
+  --danger-ink: #ffa3a0;
+  --serious-soft: #43291a;
+  --serious-ink: #ffb68a;
+  --warning-soft: #3d3112;
+  --warning-ink: #f3cc62;
+  --success-soft: #1a3a23;
+  --success-ink: #8ddb9f;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+}
+
+@layer base {
+  html {
+    background: var(--page);
+    color: var(--ink);
+    font-family: var(--font-body);
+    -webkit-text-size-adjust: 100%;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

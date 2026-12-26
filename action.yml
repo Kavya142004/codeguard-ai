@@ -1,0 +1,27 @@
+name: CodeGuard AI
+description: Finds security problems and bugs in Python, JavaScript and TypeScript code
+inputs:
+  path:
+    description: Folder to check
+    default: .
+  fail-on:
+    description: "The build stops from this severity: critical, high, medium or low"
+    default: high
+  sarif:
+    description: File for the result. Give it to github/codeql-action/upload-sarif to see the findings in the pull request
+    default: codeguard.sarif
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.13"
+    - shell: bash
+      run: pip install --quiet -r "$GITHUB_ACTION_PATH/backend/requirements-check.txt"
+    - shell: bash
+      env:
+        PYTHONPATH: ${{ github.action_path }}/backend
+        CHECK_PATH: ${{ inputs.path }}
+        FAIL_ON: ${{ inputs.fail-on }}
+        SARIF: ${{ inputs.sarif }}
+      run: python -m app.check "$CHECK_PATH" --fail-on "$FAIL_ON" --sarif "$SARIF"

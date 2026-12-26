@@ -1,0 +1,5 @@
+# Everything the command line tool needs. The website uses requirements.txt.
+packaging==26.4
+tree-sitter==0.27.0
+tree-sitter-javascript==0.25.0
+tree-sitter-typescript==0.23.2

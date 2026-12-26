@@ -1,0 +1,212 @@
+{
+ "development": {
+  "pages": 615,
+  "found": 0.91,
+  "false_alarms": 0.082,
+  "categories": [
+   {
+    "name": "Shell command injection",
+    "real": 5,
+    "found": 4,
+    "harmless": 5,
+    "false_alarms": 0
+   },
+   {
+    "name": "Code execution",
+    "real": 10,
+    "found": 9,
+    "harmless": 18,
+    "false_alarms": 2
+   },
+   {
+    "name": "Unsafe deserialization",
+    "real": 9,
+    "found": 7,
+    "harmless": 20,
+    "false_alarms": 3
+   },
+   {
+    "name": "Weak hash",
+    "real": 34,
+    "found": 34,
+    "harmless": 40,
+    "false_alarms": 0
+   },
+   {
+    "name": "LDAP injection",
+    "real": 7,
+    "found": 6,
+    "harmless": 7,
+    "false_alarms": 2
+   },
+   {
+    "name": "Path traversal",
+    "real": 28,
+    "found": 25,
+    "harmless": 57,
+    "false_alarms": 6
+   },
+   {
+    "name": "Open redirect",
+    "real": 10,
+    "found": 10,
+    "harmless": 8,
+    "false_alarms": 1
+   },
+   {
+    "name": "Cookie without Secure",
+    "real": 14,
+    "found": 14,
+    "harmless": 5,
+    "false_alarms": 0
+   },
+   {
+    "name": "SQL injection",
+    "real": 2,
+    "found": 2,
+    "harmless": 4,
+    "false_alarms": 0
+   },
+   {
+    "name": "Trust boundary (no rule yet)",
+    "real": 8,
+    "found": 0,
+    "harmless": 10,
+    "false_alarms": 0
+   },
+   {
+    "name": "Predictable random values",
+    "real": 48,
+    "found": 48,
+    "harmless": 113,
+    "false_alarms": 0
+   },
+   {
+    "name": "XPath injection",
+    "real": 30,
+    "found": 27,
+    "harmless": 65,
+    "false_alarms": 13
+   },
+   {
+    "name": "Cross-site scripting",
+    "real": 13,
+    "found": 12,
+    "harmless": 31,
+    "false_alarms": 3
+   },
+   {
+    "name": "XML external entities",
+    "real": 5,
+    "found": 5,
+    "harmless": 9,
+    "false_alarms": 2
+   }
+  ]
+ },
+ "test": {
+  "pages": 615,
+  "found": 0.886,
+  "false_alarms": 0.114,
+  "categories": [
+   {
+    "name": "Shell command injection",
+    "real": 8,
+    "found": 3,
+    "harmless": 2,
+    "false_alarms": 1
+   },
+   {
+    "name": "Code execution",
+    "real": 10,
+    "found": 8,
+    "harmless": 15,
+    "false_alarms": 0
+   },
+   {
+    "name": "Unsafe deserialization",
+    "real": 9,
+    "found": 6,
+    "harmless": 16,
+    "false_alarms": 0
+   },
+   {
+    "name": "Weak hash",
+    "real": 37,
+    "found": 37,
+    "harmless": 40,
+    "false_alarms": 0
+   },
+   {
+    "name": "LDAP injection",
+    "real": 9,
+    "found": 9,
+    "harmless": 6,
+    "false_alarms": 3
+   },
+   {
+    "name": "Path traversal",
+    "real": 37,
+    "found": 34,
+    "harmless": 46,
+    "false_alarms": 7
+   },
+   {
+    "name": "Open redirect",
+    "real": 3,
+    "found": 3,
+    "harmless": 13,
+    "false_alarms": 8
+   },
+   {
+    "name": "Cookie without Secure",
+    "real": 10,
+    "found": 10,
+    "harmless": 10,
+    "false_alarms": 0
+   },
+   {
+    "name": "SQL injection",
+    "real": 3,
+    "found": 3,
+    "harmless": 7,
+    "false_alarms": 0
+   },
+   {
+    "name": "Trust boundary (no rule yet)",
+    "real": 10,
+    "found": 0,
+    "harmless": 9,
+    "false_alarms": 0
+   },
+   {
+    "name": "Predictable random values",
+    "real": 51,
+    "found": 51,
+    "harmless": 114,
+    "false_alarms": 0
+   },
+   {
+    "name": "XPath injection",
+    "real": 21,
+    "found": 18,
+    "harmless": 70,
+    "false_alarms": 14
+   },
+   {
+    "name": "Cross-site scripting",
+    "real": 18,
+    "found": 18,
+    "harmless": 27,
+    "false_alarms": 6
+   },
+   {
+    "name": "XML external entities",
+    "real": 3,
+    "found": 3,
+    "harmless": 11,
+    "false_alarms": 5
+   }
+  ]
+ }
+}
